@@ -1,0 +1,24 @@
+<resources>
+    <string name="app_name">Branch Take Home</string>
+
+    <string name="todo_list_title">To Do Items</string>
+    <string name="todo_list_header_delete">Delete all items</string>
+    <string name="todo_list_loading">Loading to-do items</string>
+    <string name="todo_list_empty_message">No to-do items</string>
+    <string name="todo_list_filter_empty_message">No to-do items for this user</string>
+    <string name="todo_list_sync_preloaded_items">Load sample to-do items</string>
+    <string name="todo_list_add_item">Add to-do item</string>
+    <string name="todo_list_error_message">Unable to display to-do items</string>
+    <string name="todo_list_retry">Retry</string>
+    <string name="todo_list_delete_item">Delete</string>
+
+    <string name="user_filter_description">Filter by user</string>
+    <string name="user_filter_all">All users</string>
+    <string name="user_filter_user">User: %1$d</string>
+    <string name="user_filter_local">My items</string>
+
+    <string name="dialog_confirm">Confirm</string>
+    <string name="dialog_cancel">Cancel</string>
+    <string name="add_todo_dialog_field_label">Title</string>
+    <string name="delete_all_dialog_title">Delete all items?</string>
+</resources>
