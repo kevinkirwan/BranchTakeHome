@@ -67,43 +67,11 @@ fun AddTodoDialog(
     LaunchedEffect(Unit) { focusRequester.requestFocus() }
 }
 
-@Composable
-fun DeleteAllDialog(
-    onConfirm: () -> Unit,
-    onDismiss: () -> Unit,
-) {
-    AlertDialog(
-        onDismissRequest = onDismiss,
-        title = { Text(stringResource(R.string.delete_all_dialog_title)) },
-        confirmButton = {
-            TextButton(onClick = onConfirm) {
-                Text(stringResource(R.string.dialog_confirm))
-            }
-        },
-        dismissButton = {
-            TextButton(onClick = onDismiss) {
-                Text(stringResource(R.string.dialog_cancel))
-            }
-        },
-    )
-}
-
 @Preview
 @Composable
 private fun AddTodoDialogPreview() {
     BranchTakeHomeTheme {
         AddTodoDialog(
-            onConfirm = {},
-            onDismiss = {},
-        )
-    }
-}
-
-@Preview
-@Composable
-private fun DeleteAllDialogPreview() {
-    BranchTakeHomeTheme {
-        DeleteAllDialog(
             onConfirm = {},
             onDismiss = {},
         )
